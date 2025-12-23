@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Error Handling in JS</title>
+</head>
+<body>
+
+<h3>JavaScript Try–Catch Example</h3>
+
+<button onclick="checkValue()">Check Value</button>
+<p id="result"></p>
+
+<script>
+function checkValue() {
+  try {
+    let value = 0;
+
+    // committing (throwing) an error
+    if (value === 0) {
+      throw new Error("Value cannot be zero");
+    }
+
+    document.getElementById("result").innerText = "Value is valid";
+
+  } catch (err) {
+    // printing error message
+    document.getElementById("result").innerText = err.message;
+  }
+}
+</script>
+
+</body>
+</html>
